@@ -34,5 +34,28 @@ public class LLCF {
         list.removeLast();
         System.out.println("After remove element "+ list    );
         System.out.println(list.size());
+
+        //Traverse a linekd list
+        for(int i =0 ;i<list.size();i++){
+            System.out.println(i + "th element is " + list.get(i));
+        }
+        //Using for Each list
+        for(int item:list){
+            System.out.println(item);
+        }
+
+//        contains()
+//        Element আছে কি না চেক করে
+/
+//
+//        clear()
+//
+//
+//        সব Element Delete করে
+//
+//        isEmpty()
+//
+//
+//        List খালি কি না চেক করে
     }
 }
