@@ -46,7 +46,7 @@ public class LLCF {
 
 //        contains()
 //        Element আছে কি না চেক করে
-/
+//
 //
 //        clear()
 //
