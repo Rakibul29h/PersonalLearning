@@ -23,7 +23,7 @@ public class CustomStack {
         return true;
     }
 
-    private boolean isFull(){
+    protected boolean isFull(){
         return ptr == data.length -1;
     }
 
